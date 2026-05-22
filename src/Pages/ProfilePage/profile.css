@@ -1,0 +1,6 @@
+.personal_page {
+    @apply bg-back_blue p-4 w-full flex-col h-full flex overflow-hidden gap-2
+}
+.test_title {
+    @apply p-2 font-bold rounded-[40px] bg-white w-fit
+}

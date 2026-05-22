@@ -1,0 +1,46 @@
+.add_tech_page {
+    @apply bg-back_blue h-full w-full  flex flex-row gap-8 justify-start items-start p-4
+}
+
+.add_tech_container {
+    @apply w-[640px] h-full rounded-r-[40px] flex flex-col justify-between  items-start p-8 bg-white
+}
+
+.add_tech_container_title {
+    @apply text-text_black_dark text-5xl font-bold font-['Roboto'] h-[30px]
+}
+
+.add_input {
+    @apply w-[360px] h-[51px] p-4 bg-stone-50 rounded-[10px] border justify-start items-start gap-2.5 inline-flex
+}
+
+.add_tech_input_label {
+    @apply self-stretch h-6 justify-start items-center inline-flex text-text_grey_dark text-xs font-medium font-['Roboto']
+}
+
+.add_tech_input {
+    @apply w-full h-[70px] flex-col justify-start items-start inline-flex
+}
+
+.save_blue_button {
+    @apply w-[280px] cursor-pointer text-white text-base font-bold font-['Roboto']  h-[51px] px-8 bg-accent rounded-[100px] justify-center items-center gap-2.5 inline-flex
+}
+.clear_button {
+    @apply w-[280px] border-accent border-[1px] whitespace-nowrap cursor-pointer text-accent text-base font-bold font-['Roboto']  h-[51px] px-8 bg-white rounded-[100px] justify-center items-center gap-2.5 inline-flex
+}
+
+.buttons_block {
+    @apply justify-start items-start inline-flex gap-2
+}
+.AddTechForm {
+    @apply flex w-full h-fit flex-col gap-2
+}
+.add-tech-title-input {
+    @apply w-full flex flex-col gap-2
+}
+.add_input_label_error {
+    @apply w-full
+}
+.choice_tech_type_container {
+    @apply w-full h-fit flex flex-col gap-2 bg-neutral-100 p-4 rounded-[40px]
+}

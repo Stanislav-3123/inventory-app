@@ -1,0 +1,6 @@
+.nav_bar_link {
+    @apply flex duration-500 h-16 py-2 flex-col fill-black hover:fill-accent text-black justify-center items-center gap-2 text-[12px] hover:font-semibold font-normal font-['Roboto']
+}
+.active {
+    @apply text-active_black font-bold duration-500 fill-accent
+}

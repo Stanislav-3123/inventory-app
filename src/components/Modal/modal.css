@@ -1,0 +1,3 @@
+.ModalFrame {
+    @apply  fixed w-full h-full inset-0 flex flex-row gap-px items-start justify-start z-30 bg-black bg-opacity-40
+}

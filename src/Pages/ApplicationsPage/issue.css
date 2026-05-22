@@ -1,0 +1,33 @@
+.issues_page {
+    @apply bg-back_blue h-full w-full flex flex-col gap-4 justify-start items-start p-4
+}
+.issue_title_page_count {
+    @apply w-fit h-7 px-4 bg-white rounded-[100px] justify-center items-center  inline-flex text-accent text-base font-black font-['Roboto']
+}
+.issue_title_page_text {
+    @apply text-black text-5xl font-bold font-['Roboto']
+}
+.issue_list_card {
+    @apply w-[256px] h-[56px] text-center p-4 bg-white rounded-[40px] shadow flex-col justify-between items-start inline-flex hover:shadow-2xl duration-200
+}
+.history_title {
+    @apply text-xs p-1 font-normal font-['Roboto'] text-text_black_dark w-auto h-fit bg-stone-50 rounded-[10px] justify-start items-start gap-2.5 inline-flex
+}
+.issue_uuid {
+    @apply text-text_gray_dark text-sm font-medium font-['Roboto']
+}
+.issue_histories_container {
+    @apply flex flex-col gap-4
+}
+.issue_create_at {
+    @apply text-text_gray_dark text-sm font-medium font-['Roboto']
+}
+.issue_list_card_titles {
+    @apply w-full 
+}
+.issue_list_head_icon {
+    @apply w-full h-fit flex flex-row justify-between items-center
+}
+.issue_user {
+    @apply text-neutral-800 text-sm font-bold font-['Roboto']
+}

@@ -1,0 +1,44 @@
+.form {
+  @apply flex flex-col gap-4 pt-2;
+}
+
+.login_page {
+  @apply w-full absolute top-0 left-0 h-screen bg-neutral-50 flex justify-end;
+}
+
+.login_form_title {
+  @apply text-5xl font-bold font-['Roboto'] text-active_black;
+}
+
+.login_form_helper {
+  @apply text-base font-normal font-['Roboto'] text-[#616161];
+}
+
+.login_form_inputs_container {
+  @apply w-[360px] h-[108px] flex-col justify-start items-start gap-4 inline-flex;
+}
+
+.login_form_input {
+  @apply w-[360px] h-[51px] p-4 bg-stone-50 rounded-[10px] border justify-start items-start gap-2.5 inline-flex;
+}
+
+.login_button {
+  @apply w-full h-[41px] px-8 bg-accent text-white text-base font-bold font-['Roboto'] rounded-[100px] justify-center items-center gap-2.5 inline-flex cursor-pointer
+}
+
+.api_test_button {
+  @apply w-fit h-fit px-8 py-2 bg-accent text-white text-base font-bold font-['Roboto'] rounded-[100px] justify-center items-center gap-2.5 inline-flex cursor-pointer;
+}
+.login_titles_container {
+  @apply w-[360px] h-[83px] flex-col justify-start items-start gap-2 inline-flex;
+}
+.login-form-modal {
+  @apply w-[720px] bg-white relative opacity-90 shadow backdrop-blur-[20px] flex-col justify-center items-center gap-2.5 inline-flex;
+}
+.input {
+  @apply w-full h-[60px] p-4 bg-white rounded-[20px] border  justify-start items-center gap-2.5 inline-flex
+}
+
+.error_input {
+  @apply w-full h-[60px] p-4 bg-white rounded-[20px] border  justify-start items-center gap-2.5 inline-flex;
+}

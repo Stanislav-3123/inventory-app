@@ -1,0 +1,12 @@
+.header_search_input {
+    @apply text-active_black text-base font-normal font-['Roboto'] p-4 w-[362px] border-black_gray_dark flex flex-row relative justify-between  border border-gray rounded-[40px] h-12 items-center
+}
+.add_item_button {
+    @apply w-auto h-12 pl-8 pr-1 bg-accent rounded-[100px] justify-center items-center gap-2.5 inline-flex text-white text-base font-bold font-['Roboto'] whitespace-nowrap
+}
+.header {
+    @apply w-full flex flex-row justify-between h-fit px-4 py-2 items-center bg-white
+}
+.header_options {
+	@apply hidden
+}

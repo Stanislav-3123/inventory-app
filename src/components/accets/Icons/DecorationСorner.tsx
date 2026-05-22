@@ -1,0 +1,8 @@
+
+export const DecorationCorner = () => {
+    return  <div className="self-end">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path id="Subtract" d="M20 0V20H0C11.0457 20 20 11.0459 20 0Z" fill="#F9F9F9"/>
+            </svg>
+        </div>
+};

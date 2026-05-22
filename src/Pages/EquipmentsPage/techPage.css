@@ -1,0 +1,71 @@
+.tech_page {
+    @apply w-full h-full flex flex-col gap-4 justify-start items-start p-4 bg-back_blue
+}
+.activate_tech_button {
+    @apply w-full h-[41px] px-8 bg-accent text-white text-base font-bold font-['Roboto'] rounded-[100px] justify-center items-center gap-2.5 inline-flex cursor-pointer
+}
+.tech_title_page_text {
+    @apply text-black text-5xl font-bold font-['Roboto']
+}
+
+.tech_title_page_count {
+    @apply w-fit h-7 px-4 bg-white rounded-[100px] justify-center items-center  inline-flex text-accent text-base font-black font-['Roboto']
+}
+
+.tech_filters_block {
+    @apply flex w-full h-fit flex-row justify-between
+}
+
+.filtered_tech_container {
+    @apply gap-4 w-full flex flex-row flex-wrap justify-start items-start overflow-y-scroll p-1
+}
+
+.tech_info_block {
+    @apply w-fit h-[22px] px-2 py-1 bg-violet-500 rounded justify-center items-center gap-2.5 inline-flex text-white text-xs font-bold font-['Roboto']
+}
+
+.tech_list_card {
+    @apply w-[200px] h-[200px] p-4 bg-white rounded-[40px] shadow flex-col justify-between items-center inline-flex
+}
+.delete_tech_list_card {
+    @apply w-[200px] h-[200px] p-4  rounded-[40px] shadow flex-col justify-between items-center inline-flex
+}
+
+.tech_list_title {
+    @apply w-full text-text_black_dark text-sm text-center font-bold font-['Roboto']
+}
+
+.tech_type_block {
+    @apply cursor-pointer text-white text-xs font-bold font-['Roboto'] w-fit h-fit px-2 py-1 rounded justify-center items-center gap-2.5 inline-flex
+}
+
+.tech_status_block {
+    @apply bg-neutral-100 p-2 rounded-[40px] w-fit cursor-pointer text-text_black_dark text-xs font-bold h-fit justify-center items-center gap-1 inline-flex font-['Roboto']
+}
+
+.status_color {
+    @apply w-2 h-2 relative rounded-[100px]
+}
+
+.techStatusFilters {
+    @apply flex flex-row  gap-4
+}
+
+.tech_status_filter {
+    @apply cursor-pointer whitespace-nowrap text-text_black_medium text-sm font-bold font-['Roboto'] w-fit h-10 px-4 rounded-[100px] border border-back_gray_dark justify-center items-center gap-2.5 inline-flex
+}
+
+.tech_status_filter_active {
+    @apply cursor-pointer whitespace-nowrap text-white bg-back_black_dark text-sm font-bold font-['Roboto'] w-fit h-10 px-4 rounded-[100px] border border-back_gray_dark justify-center items-center gap-2.5 inline-flex
+}
+
+.tech-type-filter-button-icon {
+    @apply w-2 h-2 rounded-[100px]
+}
+
+.tech-type-filter-button {
+    @apply  text-sm font-bold font-['Roboto'] cursor-pointer h-10 flex flex-row gap-1 px-4 rounded-[100px] items-center border border-back_gray_dark
+}
+.tech-type-filter-button-active {
+    @apply text-sm font-bold font-['Roboto'] text-white bg-back_black_dark cursor-pointer h-10 flex flex-row gap-1 px-4 rounded-[100px] items-center border border-back_gray_dark
+}

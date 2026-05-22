@@ -1,0 +1,425 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    ::-webkit-scrollbar {
+        width: 0;
+    }
+}
+
+:root {
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+
+body {
+    font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    width: 100%;
+    max-width: 100%;
+    background-color: #fff;
+}
+
+code {
+    font-family: sourse-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+svg {
+    display: flex;
+    align-items: center;
+}
+
+/*COMMON*/
+.fc {
+    @apply flex flex-col
+}
+
+.fr {
+    @apply flex flex-row
+}
+
+.close_and_return {
+    @apply absolute top-[16px] left-[656px] w-12 h-12 bg-white rounded-[100px] justify-center items-center gap-2.5 inline-flex fill-text_gray_dark hover:fill-text_black_dark
+}
+
+.cancel_button {
+    @apply h-[50px] cursor-pointer w-full px-8 rounded-[100px] border border-accent justify-center items-center gap-2.5 inline-flex text-[#2962FF] text-base font-bold font-['Roboto']
+}
+
+.edit_button {
+    @apply cursor-pointer px-8 w-full bg-blue-600 rounded-[100px] h-[51px] justify-center self-end items-center gap-2.5 flex text-white text-base font-bold font-['Roboto']
+}
+
+.black_button {
+    @apply text-white text-base font-bold bg-zinc-700 w-full h-12 rounded-[100px]
+}
+
+.title_page_text {
+    @apply text-black text-5xl font-bold font-['Roboto']
+}
+
+.title_page_count {
+    @apply w-auto h-7 px-4 bg-white rounded-[100px] flex-col justify-center items-center  inline-flex text-accent text-base font-black font-['Roboto']
+}
+
+/*COMMON*/
+
+
+/*LAYOUT*/
+
+
+.header_link_personal_area {
+    @apply w-12 h-12 p-4 bg-sky-100 rounded-[100px] border border-accent justify-start items-start gap-2.5 inline-flex
+}
+
+.header_options {
+    @apply w-auto items-center flex flex-row gap-2
+}
+
+
+.layout {
+    @apply flex bg-back_blue h-screen w-full
+}
+
+.pages_in_layout {
+    @apply w-full h-screen mt-[72px] ml-20
+}
+
+.nav_bar {
+    @apply flex flex-col bg-back_white  px-2 py-2 w-20 gap-2 justify-center items-center
+}
+
+/*LAYOUT*/
+
+/*APPLICATIONS-PAGE*/
+.application_new_equip {
+    @apply text-text_black_medium text-lg font-bold font-['Roboto'] px-8 py-4 bg-back_blue w-full rounded-[20px] border border-white flex-col justify-start items-start gap-4 inline-flex
+}
+
+
+.application_equipment_list_title {
+    @apply text-text_black_medium text-lg font-bold font-['Roboto']
+}
+
+.application_details_info {
+    @apply flex flex-col justify-between h-40 w-96
+}
+
+.application_details_info_all {
+    @apply flex flex-row gap-8 w-full h-40
+}
+
+.application_details_info_number {
+    @apply text-text_black_medium text-base font-medium font-['Roboto']
+}
+
+.application_equipments_list {
+    @apply flex flex-col gap-4 overflow-y-scroll
+}
+
+.application_equipment {
+    @apply flex flex-row justify-between  h-[86px] p-8 rounded-[20px] border
+}
+
+.application_details_initiator_name {
+    @apply text-text_black_dark text-[32px] font-bold font-['Roboto']
+}
+
+.application_equipment_index {
+    @apply text-text_black_dark text-sm font-bold font-['Roboto']
+}
+
+.copy_icon {
+    @apply cursor-pointer hover:fill-accent duration-300 p-1.5 hover:p-2.5 bg-sky_medium bg-opacity-10 fill-sky_medium rounded-[5px] justify-start items-start gap-2.5 inline-flex
+}
+
+.application_copy_block {
+    @apply flex-row w-96 h-6 justify-start items-center gap-2 inline-flex
+}
+
+.application_equipment_list {
+    @apply h-[450px] lg:h-[600px] flex flex-col gap-4
+}
+
+.application_equipment_title {
+    @apply w-[331px] text-text_black_dark text-sm font-bold font-['Roboto']
+}
+
+.new_application_content {
+    @apply flex flex-col gap-2
+}
+
+.add_new_application_equipment_button {
+    @apply cursor-pointer relative w-full h-16 p-2 rounded-[10px] border border-gray items-center justify-between inline-flex text-text_gray_dark font-['Roboto'] text-sm font-bold
+}
+
+.add_new_application_equipment_icon {
+    @apply fill-accent w-12 h-12 bg-back_blue rounded-[10px] justify-center items-center gap-2.5 inline-flex
+}
+
+.arrow_down_application_type {
+    @apply w-8 h-8 bg-back_blue rounded-[10px] justify-center items-center gap-2.5 inline-flex fill-accent
+}
+
+.new_application_equipments_types {
+    @apply h-16 w-full relative border border-gray flex flex-row justify-between items-center p-4 rounded-[10px] cursor-pointer
+}
+
+/*APPLICATIONS-PAGE*/
+
+
+/*PERSONAL-PAGE*/
+
+
+/*PERSONAL-PAGE*/
+
+/*EQUIPMENTS-PAGE*/
+.equipment_current_data {
+    @apply flex flex-col h-full
+}
+
+.equipment_edit_button {
+    @apply cursor-pointer fixed bottom-[32px] px-8 bg-accent rounded-[100px] w-[576px] h-[51px] justify-center self-end items-center gap-2.5 flex text-white text-base font-bold font-['Roboto']
+}
+
+.equipments_page_title {
+    @apply text-text_black_dark text-5xl font-bold font-['Roboto']
+}
+
+.equipments_page {
+    @apply w-full flex flex-col gap-8 justify-start items-start p-8
+}
+
+.equipment_card_title {
+    @apply flex flex-row gap-8
+}
+
+.filters_container {
+    @apply flex flex-row justify-start flex-wrap gap-1.5 rounded-[100px] w-full
+}
+
+/*EQUIPMENTS-PAGE*/
+
+.edit_input_label {
+    @apply text-neutral-400 text-xs font-medium font-['Roboto']
+}
+
+.edit_input {
+    @apply h-[46px] w-full px-6 py-4 bg-stone-50 rounded-[10px] border border-neutral-200 justify-start items-start gap-2.5 inline-flex
+}
+
+
+.history_columns {
+    @apply text-[#263238] text-xs font-bold font-['Roboto']
+}
+
+.user_equipments {
+    @apply relative hover:bg-white duration-300 hover:border w-[181.33px] h-[99px] p-8 bg-sky-100 rounded-[20px] flex-col justify-center items-start gap-4 inline-flex
+}
+
+/*.user_equipments {*/
+/*  div {*/
+/*    @apply bg-red-500*/
+/*  }*/
+/*}*/
+
+/*.user_equipments:hover {*/
+/*  div {*/
+/*    @apply absolute bg-neutral-800 rounded-[10px] bottom-0 right-0 w-10 h-10 flex justify-center items-center cursor-pointer*/
+/*  }*/
+/*}*/
+.new_app_details_card {
+    @apply flex flex-col justify-between relative w-[640px] h-full p-8 bg-white rounded-r-[40px]
+}
+
+.app_details_card {
+    @apply flex flex-col gap-2 relative w-[640px] h-full p-8 bg-white rounded-r-[40px]
+}
+
+.app_add_card {
+    @apply flex flex-col gap-8 relative w-[640px] h-full p-8 justify-start items-start bg-white rounded-r-[40px]
+}
+
+.add_app_input {
+    @apply h-[46px] w-full px-6 py-4 opacity-60 bg-stone-50 rounded-[10px] border border-neutral-200 justify-start items-start gap-2.5 inline-flex
+}
+
+.free_equip_search_input {
+    @apply text-base font-normal font-['Roboto'] p-4 w-full border-black_gray_dark flex flex-row relative justify-between  border border-gray rounded-[40px] h-12 items-center
+}
+
+.add_name_inputs_container {
+    @apply h-auto w-full py-1 rounded-[20px] flex-col justify-start items-start gap-2 inline-flex
+}
+
+.app_add_equip_container {
+    @apply w-full flex flex-col gap-1 h-full
+}
+
+.add_app_title {
+    @apply text-back_black_dark text-[32px] font-bold font-['Roboto']
+}
+
+.selected_modal_window {
+    @apply fixed w-full h-full inset-0 flex flex-col items-start justify-start z-30 bg-black bg-opacity-40
+}
+
+.show_details_block {
+    @apply self-stretch justify-center items-center hidden
+}
+
+
+.app_card {
+    @apply cursor-pointer w-[312px] h-[316px] p-8 bg-white rounded-[40px] shadow-xl flex-col gap-4 items-start inline-flex
+}
+
+.show_details_block_app {
+    @apply backdrop-blur-[1px] opacity-0 w-full h-[42px] duration-300 self-center rounded-[40px]  items-center justify-center absolute bottom-0 left-[125px]
+}
+
+/*.app_card:hover {*/
+/*  .show_details_block_app {*/
+/*    @apply opacity-100*/
+/*  }*/
+/*}*/
+
+.add_item_app_input {
+    @apply text-text_gray_dark text-sm font-bold font-['Roboto'] placeholder:text-text_gray_dark
+}
+
+
+.equipment_list_card {
+    @apply cursor-pointer w-[300px] h-60 p-8 bg-white rounded-[40px] shadow-xl flex-col justify-between items-start inline-flex
+}
+
+.details_button {
+    @apply w-[120px] h-[42px] px-4 bg-black_blue flex rounded-[100px] justify-center items-center text-accent text-sm font-bold font-['Roboto']
+}
+
+/*.equipment_list_card:hover {*/
+/*  .show_details_block {*/
+/*    @apply flex*/
+/*  }*/
+
+/*  .equipment_status_block {*/
+/*    @apply hidden*/
+/*  }*/
+/*}*/
+
+.equipment_list_title {
+    @apply self-stretch justify-start items-center gap-4 inline-flex text-neutral-800 text-sm font-bold font-['Roboto']
+}
+
+.free_equipment_title {
+    @apply text-black text-base font-normal font-['Roboto']
+}
+
+.free_equipment {
+    @apply w-full h-[60px] bg-white rounded-[20px] gap-[48px] items-center inline-flex p-2.5
+}
+
+.free_equip_filter_button {
+    @apply w-auto h-8 rounded-[100px] border border-back_gray_dark text-back_black_dark text-xs font-bold font-['Roboto'] justify-center items-center gap-2.5 inline-flex p-3 cursor-pointer
+}
+
+.active_free_equip_filter_button {
+    @apply w-auto h-8 rounded-[100px] border border-back_gray_dark text-back_white bg-back_black_dark text-xs font-bold font-['Roboto'] justify-center items-center gap-2.5 inline-flex p-3 cursor-pointer active:bg-black
+}
+
+.add_selected_free_equip {
+    @apply w-[298px] h-[51px] px-8 bg-accent rounded-[100px] justify-center items-center gap-2.5 inline-flex text-white text-base font-bold font-['Roboto']
+}
+
+.add_id {
+    @apply text-text_gray_dark text-sm font-medium font-['Roboto']
+}
+
+.app_card_equipList_item {
+    @apply w-[248px] h-auto p-2 bg-back_gray rounded-[10px] justify-start items-start text-text_black_medium
+}
+
+.details_block {
+    @apply flex w-full justify-center
+}
+
+.draft_app_equip_list_input {
+    @apply py-4 px-6 text-text_black_dark bg-back_blue h-16 rounded-[10px] border border-gray text-xs font-bold font-['Roboto'] w-[280px]
+}
+
+.free_equip_checkbox {
+    @apply fill-accent w-4 h-4
+}
+
+.draft_app_equip_list {
+    @apply flex flex-col gap-0.5 overflow-y-scroll h-[210px]
+}
+
+.draft_item_app {
+    @apply flex flex-row gap-4
+}
+
+.equipment_status_block {
+    @apply h-[42px] justify-between items-center inline-flex w-full
+}
+
+.equipment_card_id {
+    @apply self-stretch flex-col justify-start items-start gap-4 flex text-zinc-600 text-sm font-medium font-['Roboto']
+}
+
+
+.user_filter_container {
+    @apply flex flex-row flex-wrap gap-1.5 rounded-[100px]  w-full
+}
+
+
+.department {
+    @apply w-auto text-zinc-700 px-4 h-7 rounded-[100px] border border-zinc-700 text-xs font-bold  flex justify-center items-center
+}
+
+.is_working {
+    @apply flex flex-row text-xs font-bold justify-center items-center gap-1 w-auto h-7 bg-white rounded-[100px] border border-[#EEEBEA] px-4 whitespace-nowrap
+}
+
+.editing_type_button {
+    @apply h-12 px-4 rounded-[20px] focus:border-blue-600 border hover:border-blue-600 border-[#CFD8DC] duration-300 justify-center gap-2 inline-flex items-center
+}
+
+.active_editing_type_button {
+    @apply h-12 px-4 rounded-[20px] border border-blue-600 duration-300 justify-center gap-2 inline-flex items-center
+}
+
+.edit_input_label_error {
+    @apply text-rose-500 text-xs font-medium font-['Roboto']
+}
+
+.filter_button {
+    @apply w-auto cursor-pointer h-10 px-4 whitespace-nowrap border text-[#263238] hover:bg-zinc-700 focus:bg-zinc-700 hover:text-white duration-300 focus:text-white focus:shadow
+    text-xs font-bold rounded-[100px] hover:shadow justify-center items-center gap-2.5 inline-flex
+}
+
+.filter_button_active {
+    @apply w-auto h-10 px-4 cursor-pointer whitespace-nowrap border  bg-zinc-700 duration-300 text-white
+    text-xs font-bold rounded-[100px] shadow justify-center items-center gap-2.5 inline-flex
+}
+
+.equipment_type {
+    @apply h-[22px] px-2 py-1 rounded justify-center text-white items-center inline-flex text-xs font-bold font-['Roboto']
+}
+
+/*.active {*/
+/*  div {*/
+/*    @apply bg-back_blue h-8 px-4 rounded-[100px] flex items-center justify-center duration-500*/
+/*  }*/
+/*}*/

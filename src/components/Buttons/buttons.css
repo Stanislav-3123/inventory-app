@@ -1,0 +1,6 @@
+.delete-btn {
+    @apply w-full flex bg-red-500 p-3 font-bold rounded-2xl text-center justify-center text-white cursor-pointer
+}
+.add-btn {
+    @apply w-full flex bg-green-500 p-3 font-bold rounded-2xl text-center justify-center text-white cursor-pointer
+}
